@@ -1,0 +1,165 @@
+<html>
+    <head>
+        <title>awawawaw</title>
+        <link rel="stylesheet" href="zahwacodeX.css">
+    </head>
+        <body>
+            <h1>GAME KLIK KOLOM</h1>
+  <div id="game">
+    <!-- 9 kotak -->
+    <div class="hole" id="hole0"></div>
+    <div class="hole" id="hole1"></div>
+    <div class="hole" id="hole2"></div>
+    <div class="hole" id="hole3"></div>
+    <div class="hole" id="hole4"></div>
+    <div class="hole" id="hole5"></div>
+    <div class="hole" id="hole6"></div>
+    <div class="hole" id="hole7"></div>
+    <div class="hole" id="hole8"></div>
+  </div>
+
+  <div id="score">Skor: 0</div>
+  <button id="start-btn">Mulai Game</button>
+
+    <marquee id="h1">SEMANGAT!!!</marquee>
+
+    <h2>kamu anak yang rajin sekali</h2>
+
+    <ul type="square">
+        <li>pindah ke bagian 1 <a href="#bagian1">Klik disini</a></li>
+        <li>pindah ke bagian 2 <a href="#bagian2">Klik disini</a></li>
+        <li>pindah ke bagian 3 <a href="#bagian3">Klik disini</a></li>
+    </ul>
+
+    <p style="font-size: medium; color: rgb(43, 40, 42); border: 10px;"> Gunung Salak terkenal dengan cerita seram 
+        dan mistisnya. Beberapa cerita yang beredar antara lain penampakan makhluk halus, suara-suara aneh seperti gamelan,
+        hingga kejadian tersesat yang dialami para pendaki. </p>
+
+            <ul>
+                <li>Kerajaan Gaib</li>
+                <li>Harta Karun Terkubur:</li>
+                <li>suara gamelan</li>
+            
+            </ul>
+                
+            <ol type="a">
+                <li>seblak</li>
+                <li>bakso</li>
+                <li>basreng</li>
+
+            </ol>
+
+            <dl>
+                <dt>sim</dt>
+                <dd>surat izin mengemudi</dd>
+                <dt>KK</dt>
+                <dd>kartu keluarga</dd>
+            </dl>
+
+            <h3 id="bagian2"> cerita bagian 2</h3>
+                <h1>ceritaku saat ini</h1>
+
+            <table border="1">
+                <thead>
+                    <td>nama</td>
+                    <td>makanan</td>
+                    <td>eskul</td>
+                </thead>
+
+                <tbody>
+                    <td>zahwa</td>
+                    <td>mie ayam</td>
+                    <td>paskibra</td>
+                </tbody>
+
+            </table>
+
+            <h1 id="bagian3"> cerita bagian 3</h1>
+
+        <form>
+            <h1> Gfrom</h1>
+            <label for="nama">Nama</label>
+            <input type="text" id="nama">
+            <br><br><br>
+
+            <label for="tanggal">Tanggal</label>
+            <input type="date" id="tanggal">
+            <br><br><br>
+            
+            <label for="email">Email</label>
+            <input type="email" id="email">
+            <br><br><br>
+
+            <label>Di mana kmu tinggal</label>
+            <select>
+                <option>Bandung</option>
+                <option>Jakarta</option>
+                <option>Bekasi</option>
+                <option>Kalimantan</option
+            </select>
+
+            <br><br><br>
+
+            <input type="checkbox" id="seblak">
+            <label for="seblak">seblak</label>
+
+            <input type="checkbox" id="baso">
+            <label for="baso">baso mercon</label>
+
+            <input type="checkbox" id="mie">
+            <label for="mie">mie gacoan</label>
+        <br><br>
+
+            <button type="reset">Reset</button>
+        <br>
+            <button type="submit">Kirim</button>
+        <br><br>
+
+            <button class="ripple-button"> klik saya </button>
+
+        </form>
+
+        <p> fitur login pop up</p>
+           <button onclick="tampilkanLogin()">Login</button>
+
+        <div id="overlay" onclick="tutupPopUp()"></div>
+
+            <div id="popup-login" class="popup">
+            <h2>Login</h2>
+                <form id="loginForm" onsubmit="return prosesLogin(event)">
+                <label for="username">Username:</label><br />
+            <input type="text" id="username" name="username" required /><br /><br />
+      
+                <label for="password">Password:</label><br />
+                <input type="password" id="password" name="password" required /><br /><br />
+      
+            <button type="submit">Masuk</button>
+            <button type="button" onclick="tutupPopUp()">Batal</button>
+            </form>
+        </div>
+
+        <div id="popup-sukses" class="popup">
+            <p>Login berhasil! Selamat datang.</p>
+            <button onclick="tutupPopUp()">Tutup</button>
+        </div>
+
+        <a href="https://x.com">twitter</a>
+        <br><br>
+
+        <h2>buka halaman 2<a href="arumy.html" target="_blank">klik disini</a>
+            <br><br>
+        
+        <audio controls>
+        <source src="Masha and The Bear - Recipe For Disaster 🍲 (Episode 17).mp3" type="audio/mp3">
+</audio>
+    <br><br>
+    <video width="320" height="240" controls>
+    <source src="videoplayback.mp4" type="video/mp4">
+</video>
+
+            
+            <script src="zahwacodeeX.js"></script>
+
+        </body>
+
+</html>
